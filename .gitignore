@@ -1,0 +1,16 @@
+# Sanal ortam
+venv/
+.env/
+
+# PyCharm ayarları
+.idea/
+
+# Derlenmiş Python dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
